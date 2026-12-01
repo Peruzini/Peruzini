@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 310" width="420" height="310" role="img" aria-label="Fleet Analytics: 4 dashboards, 68 medidas analíticas, 60 medidas de UX. Capturas nativas publicadas">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e2d"/><stop offset="1" stop-color="#173a49"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#68e1cf" stroke-opacity=".08"/></pattern></defs>
+<rect x=".5" y=".5" width="419" height="309" rx="16" fill="url(#bg)" stroke="#365363"/>
+<rect x="1" y="1" width="418" height="5" rx="2" fill="#68e1cf"/>
+<rect x="300" y="14" width="104" height="114" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif"><text x="22" y="30" fill="#68e1cf" font-size="11" font-weight="700" letter-spacing="1.7">01 / BUSINESS INTELLIGENCE</text>
+<text x="22" y="70" fill="#fff" font-size="28" font-weight="700">Fleet Analytics</text>
+<text x="22" y="96" fill="#c6dce2" font-size="15">Operações e manutenção</text>
+<g transform="translate(350 66) scale(.8)" fill="none" stroke="#68e1cf" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 46V30H18V46 M25 46V20H35V46 M42 46V8H52V46 M5 48H55"/></g>
+<path d="M22 122H398" stroke="#476270"/>
+<g transform="translate(22 139)"><rect width="122" height="76" rx="8" fill="#0e2331" stroke="#2d4c5a"/><text x="10" y="33" fill="#fff" font-size="29" font-weight="700">4</text><text x="10" y="56" font-size="11.5" fill="#bed3db">dashboards</text></g><g transform="translate(149 139)"><rect width="122" height="76" rx="8" fill="#0e2331" stroke="#2d4c5a"/><text x="10" y="33" fill="#fff" font-size="29" font-weight="700">68</text><text x="10" y="56" font-size="11.5" fill="#bed3db">medidas analíticas</text></g><g transform="translate(276 139)"><rect width="122" height="76" rx="8" fill="#0e2331" stroke="#2d4c5a"/><text x="10" y="33" fill="#fff" font-size="29" font-weight="700">60</text><text x="10" y="56" font-size="11.5" fill="#bed3db">medidas de UX</text></g>
+<text x="22" y="240" fill="#68e1cf" font-size="11" font-weight="700" letter-spacing=".8">POWER BI  /  DAX  /  POWER QUERY</text>
+<rect x="22" y="257" width="376" height="34" rx="7" fill="#68e1cf" fill-opacity=".1"/>
+<circle cx="34" cy="274" r="4" fill="#68e1cf"/><text x="46" y="278" fill="#e6f0f1" font-size="12">Capturas nativas publicadas</text></g></svg>
