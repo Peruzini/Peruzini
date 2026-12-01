@@ -4,7 +4,7 @@
 
 **Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
-[**Acessar portfólio interativo ↗**](https://peruzini.github.io/bi-analytics-portfolio/) &nbsp;·&nbsp; [Código](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
+[**Acessar portfólio interativo ↗**](https://peruzini.github.io/bi-analytics-portfolio/) &nbsp;·&nbsp; [Código](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Dados & BI**](#projetos-em-destaque) &nbsp;·&nbsp; [**Software & Automação**](#software-engineering--automation) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
 
@@ -89,6 +89,21 @@ Seis cases complementares, da engenharia de dados à tomada de decisão.
 
 ---
 
+## Software Engineering & Automation
+
+Projetos próprios de software e automação, com arquitetura, documentação, testes e demonstrações controladas.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/cyberatria.png" alt="Captura real da demonstração sintética Cyber Átria" width="100%"></a></td>
+<td width="50%" valign="top"><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/">Cyber Átria — Process Automation</a></strong><br>Robô modular de automação de processos aplicado à segurança digital.<br><br>Python · SQLite · PowerShell · GitHub Actions<br>264 testes offline aprovados · 6/6 análises no piloto histórico.<br><br><a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/#arquitetura">Arquitetura</a> · <a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/#demonstracao">Simulação interativa</a> · <a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/cyberatria/CASE.md">Case técnico</a></td>
+</tr>
+</table>
+
+*Demonstração exclusivamente sintética, sem conexão com o robô real. Métricas históricas; código operacional privado.*
+
+---
+
 ## Experiência
 
 **FGV IBRE — Analista de BI**  
@@ -128,7 +143,7 @@ Além de dados e BI, desenvolvo ferramentas, automações, produtos web e projet
 | Projeto | Conheça |
 | --- | --- |
 | GanttFlow — planejamento no Power BI | [Case](case-studies/ganttflow.md) |
-| CYBER ÁTRIA — segurança digital | [Case](case-studies/cyber-atria.md) |
+| CYBER ÁTRIA — robótica de processos | [Vitrine](https://peruzini.github.io/bi-analytics-portfolio/cyberatria/) · [Case](case-studies/cyber-atria.md) |
 | VTT Scene Compiler — IA aplicada | [Case](case-studies/vtt-scene-compiler.md) |
 | Forja Mineira D20 — WordPress | [Repositório](https://github.com/Peruzini/forja-mineira-d20) |
 | Portfólio Web — desenvolvimento para negócios | [Repositório](https://github.com/Peruzini/portfolio-web) |
