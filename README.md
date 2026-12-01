@@ -4,7 +4,7 @@
 
 **Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
-[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack)
+[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
 
@@ -179,6 +179,6 @@ Versiono código, medidas, regras e evidências para manter a rastreabilidade. D
 
 **Dados confiáveis. Indicadores claros. Decisões melhores.**
 
-[Portfólio de BI e Analytics](https://github.com/Peruzini/bi-analytics-portfolio) · [Analytics Engineering](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Catálogo de projetos](docs/REPOSITORY_CATALOG_2026-11-21.md)
+[Portfólio de BI e Analytics](https://github.com/Peruzini/bi-analytics-portfolio) · [Analytics Engineering](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Catálogo de projetos](docs/REPOSITORY_CATALOG_2026-11-21.md) · [LinkedIn](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
