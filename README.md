@@ -4,7 +4,7 @@
 
 **Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
-[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
+[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
 
@@ -18,111 +18,72 @@ Formado em **Engenharia de Minas e Ciência de Dados**, com experiência em **BI
 
 ## Projetos em destaque
 
-Três cases complementares, da engenharia de dados à tomada de decisão. Explore a solução, o código e as evidências de cada projeto.
+Seis cases complementares, da engenharia de dados à tomada de decisão.
+
+| Cases de BI e dados | Dashboards | Power BI Desktop | HTML |
+| :---: | :---: | :---: | :---: |
+| **6** | **20** | **4** | **16** |
+
+**[Explorar a galeria completa dos 20 dashboards →](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)**
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="assets/case-fleet.svg" alt="Fleet Analytics: 4 dashboards, 68 medidas analíticas e 60 medidas de UX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced">Fleet Analytics →</a></strong></td>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt"><img src="assets/case-ecommerce.svg" alt="E-commerce Analytics: 6 fontes sintéticas, 7 marts dbt e 39 medidas DAX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt">E-commerce Analytics →</a></strong></td>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="assets/case-equip.svg" alt="EquipAnalytics: 100 mil eventos únicos, 7 testes aprovados e 99.698 registros válidos Silver" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos">EquipAnalytics →</a></strong></td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/fleet.png" alt="Prévia recortada de Fleet Analytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced">Fleet Analytics</a></strong><br>4 dashboards · Power BI Desktop<br>Produção, manutenção, custos e criticidade</td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/ecommerce.png" alt="Prévia recortada de E-commerce Analytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics">E-commerce Analytics</a></strong><br>4 dashboards · HTML<br>Receita, pedidos, clientes e canais</td>
 </tr>
-</table>
-
-**Ir direto:** [Fleet](#01--fleet-analytics--business-intelligence-operacional) · [E-commerce](#02--e-commerce-analytics--analytics-engineering) · [EquipAnalytics](#03--equipanalytics--data-engineering)
-
-### 01 · Fleet Analytics — Business Intelligence operacional
-
-**Problema:** identificar os ativos que concentram perdas de desempenho, manutenção e custos.  
-**Solução:** modelo dimensional, DAX avançado e quatro dashboards integrados de gestão de equipamentos.
-
-<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/01-executiva.png" alt="Captura real da Visão Executiva no Power BI Desktop" width="100%"></a>
-
-[**Galeria completa**](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced) · [PBIP editável](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet) · [Case técnico](case-studies/fleet-analytics.md)
-
-<details>
-<summary><strong>Arquitetura e linhagem — Power Query, modelo dimensional e DAX</strong></summary>
-
-[![Arquitetura Fleet Analytics: Power Query, modelo estrela, DAX e Power BI](assets/architecture-fleet.svg)](assets/architecture-fleet.svg)
-
-[Modelo dimensional e regras de negócio](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced) · [Modelo semântico](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet/FleetAnalytics.SemanticModel)
-
-</details>
-
-<details>
-<summary><strong>Ver os outros três dashboards nativos</strong></summary>
-
-<table>
 <tr>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/fleet-dax-advanced/results/gallery/02-performance.png"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/02-performance.png" alt="Performance da Frota" width="100%"></a><br><strong>Performance</strong></td>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/fleet-dax-advanced/results/gallery/03-manutencao.png"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/03-manutencao.png" alt="Manutenção e Pareto" width="100%"></a><br><strong>Manutenção &amp; Pareto</strong></td>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/fleet-dax-advanced/results/gallery/04-criticidade.png"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/04-criticidade.png" alt="Criticidade e Priorização" width="100%"></a><br><strong>Criticidade</strong></td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/equip.png" alt="Prévia recortada de EquipAnalytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics">EquipAnalytics</a></strong><br>3 dashboards · HTML<br>PySpark, qualidade e consumo operacional</td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/comercial"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/comercial.png" alt="Prévia recortada de Análise Comercial" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/comercial">Análise Comercial</a></strong><br>3 dashboards · HTML<br>Receita, margem, lojas e categorias</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/projetos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/projetos.png" alt="Prévia recortada de Indicadores de Projetos" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/projetos">Indicadores de Projetos</a></strong><br>3 dashboards · HTML<br>Carteira, backlog, atrasos e entregas</td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/marketing"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/marketing.png" alt="Prévia recortada de Marketing Analytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/marketing">Marketing Analytics</a></strong><br>3 dashboards · HTML<br>Aquisição, conversão, CAC e ROAS</td>
 </tr>
 </table>
 
-As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. Os dados são 100% sintéticos.
-
-</details>
-
-### 02 · E-commerce Analytics — Analytics Engineering
-
-**Problema:** consolidar fontes comerciais com granularidades distintas e evitar duplicidade na receita.  
-**Solução:** dbt staging, intermediate e marts, controles de qualidade, processamento incremental, snapshot SCD2 e consumo em Power BI.
-
-| Pedidos sintéticos | Receita reconhecida no cenário | Marts analíticos |
-| :---: | :---: | :---: |
-| **4.200** | **R$ 2,70 milhões** | **7** |
-
-[**Repositório**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Case técnico](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md) · [PBIP](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/powerbi) · [Modelos dbt](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/models)
-
-<a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics"><img src="https://raw.githubusercontent.com/Peruzini/analytics-engineering-snowflake-dbt/main/labs/ecommerce-analytics/gallery/executiva.png" alt="Captura real do dashboard HTML E-commerce Analytics — Receita e performance" width="100%"></a>
-
-[**Galeria HTML completa — 4 dashboards**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics) · [Receita](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/executiva.png) · [Pedidos](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/pedidos.png) · [Clientes](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/clientes.png) · [Canais](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/canais.png)
-
-*Capturas reais do navegador, dados 100% sintéticos. A vitrine HTML possui filtros, gráficos interativos e exportação; é independente do PBIP.*
+*Prévias recortadas de capturas reais; as imagens completas estão na [galeria unificada](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md). Dados sintéticos. As aplicações HTML têm código interativo para execução local, sem hospedagem pública nesta entrega.*
 
 <details>
-<summary><strong>Arquitetura e linhagem — seeds, dbt, marts e Power BI</strong></summary>
+<summary><strong>Fleet Analytics — modelo dimensional, DAX e Power BI</strong></summary>
 
-[![Linhagem E-commerce: seeds CSV, dbt DuckDB, marts, Power Query e Power BI](assets/architecture-ecommerce.svg)](assets/architecture-ecommerce.svg)
+**Problema:** identificar os ativos que concentram perdas operacionais e custos. **Solução:** modelo estrela, Power Query autossuficiente, 68 medidas analíticas e 60 medidas auxiliares de UX. Quatro páginas nativas aprovadas visualmente.
 
-[Documentação de linhagem dbt](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/model-lineage.md) · [Baseline Snowflake](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/SNOWFLAKE_INTEGRATION_BASELINE_2026-10-12.md)
+[![Arquitetura Fleet Analytics](assets/architecture-fleet.svg)](assets/architecture-fleet.svg)
 
-</details>
-
-### 03 · EquipAnalytics — Data Engineering
-
-**Problema:** garantir a confiabilidade dos indicadores operacionais diante de duplicidades, rejeições e valores inconsistentes.  
-**Solução:** processamento PySpark em Bronze/Silver/Gold, validação, deduplicação, reconciliação e persistência Parquet.
-
-<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/labs/equipanalytics/gallery/pipeline.png" alt="Captura real da vitrine HTML EquipAnalytics — Pipeline e escala" width="100%"></a>
-
-[**Galeria HTML — 3 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics) · [Pipeline e escala](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/gallery/pipeline.png) · [Qualidade](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/gallery/qualidade.png) · [Eficiência operacional](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/gallery/operacao.png)
-
-| Eventos únicos gerados | Rejeições | Versões duplicadas |
-| :---: | :---: | :---: |
-| **100.000** | **302** | **200** |
-
-[**Case técnico**](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Registro da execução](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json) · [CI registrada](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
-
-*Capturas reais do navegador. Pipeline e qualidade usam as contagens históricas de execução Spark local em CI (14/09/2026); eficiência operacional usa exclusivamente os agregados versionados da amostra de 10 registros (4 válidos). Não são capturas Power BI nem nova execução Spark.*
-
-<details>
-<summary><strong>Arquitetura e fluxo — Bronze, qualidade, Silver e Gold</strong></summary>
-
-[![Pipeline EquipAnalytics: Bronze, validação PySpark, Silver, Gold e quarentena](assets/architecture-equip.svg)](assets/architecture-equip.svg)
-
-[Validação e reconciliação](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/docs/validacao.md) · [Registro CI de 100 mil eventos](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json)
+[Case técnico](case-studies/fleet-analytics.md) · [Modelo semântico](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet/FleetAnalytics.SemanticModel) · [PBIP editável](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet) · [Galeria nativa](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced/results/gallery)
 
 </details>
 
 <details>
-<summary><strong>Outros estudos analíticos — projetos, comercial e marketing</strong></summary>
+<summary><strong>E-commerce Analytics — dbt, SQL, Snowflake e camada de BI</strong></summary>
 
-| Projeto | Competências demonstradas | Explore |
+**Problema:** consolidar fontes comerciais e preservar a regra de receita. **Solução:** seis fontes, staging, intermediate, sete marts, testes SQL, incremental e snapshot SCD2. 4.200 pedidos sintéticos, R$ 2,70 milhões de receita reconhecida no cenário e 39 medidas DAX no PBIP.
+
+[![Arquitetura E-commerce Analytics](assets/architecture-ecommerce.svg)](assets/architecture-ecommerce.svg)
+
+[Case técnico](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md) · [Modelos dbt](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/models) · [Linhagem](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/model-lineage.md) · [Baseline Snowflake](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/SNOWFLAKE_INTEGRATION_BASELINE_2026-10-12.md) · [PBIP](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/powerbi)
+
+</details>
+
+<details>
+<summary><strong>EquipAnalytics — PySpark, qualidade e arquitetura Medalhão</strong></summary>
+
+**Problema:** impedir que duplicidades e registros inválidos distorçam indicadores. **Solução:** Bronze/Silver/Gold, validação, deduplicação, quarentena e reconciliação. Na execução Spark local de 14/09/2026, 100.200 registros Bronze = 99.698 válidos + 302 rejeições + 200 versões duplicadas, com 7 testes aprovados. Os indicadores de eficiência operacional utilizam a amostra controlada de quatro eventos válidos, não agregados dos 100 mil eventos.
+
+[![Arquitetura EquipAnalytics](assets/architecture-equip.svg)](assets/architecture-equip.svg)
+
+[Case técnico](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Evidência CI](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json) · [Execução registrada](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
+
+</details>
+
+<details>
+<summary><strong>Comercial, Projetos e Marketing — regras de negócio, SQL e BI</strong></summary>
+
+| Case | Escopo analítico | Documentação |
 | --- | --- | --- |
-| **Indicadores de projetos** | Backlog, prazos, planejamento e desempenho de equipes | [3 dashboards HTML](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/projetos) · [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/indicadores-projetos) |
-| **Análise comercial** | Receita, margem, categorias e lojas | [3 dashboards HTML](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/comercial) · [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/analise-comercial) |
-| **Marketing Analytics** | Aquisição, conversão, CAC e ROAS | [3 dashboards HTML](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/marketing) · [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/marketing-analytics) |
+| Análise Comercial | Receita líquida, lucro bruto, margem ponderada, ticket médio, lojas e categorias | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/analise-comercial) |
+| Indicadores de Projetos | Carteira, backlog vencido e entregas por data de conclusão; fotografia de 31/12/2025 | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/indicadores-projetos) |
+| Marketing Analytics | Funil, conversão, CAC e ROAS com atribuição simplificada | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/marketing-analytics) |
 
 </details>
 
@@ -237,6 +198,6 @@ Versiono código, medidas, regras e evidências para manter a rastreabilidade. D
 
 **Dados confiáveis. Indicadores claros. Decisões melhores.**
 
-[Portfólio de BI e Analytics](https://github.com/Peruzini/bi-analytics-portfolio) · [Analytics Engineering](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Catálogo de projetos](docs/REPOSITORY_CATALOG_2026-11-21.md) · [LinkedIn](https://www.linkedin.com/in/peruzini-rafael/)
+[Portfólio de BI e Analytics](https://github.com/Peruzini/bi-analytics-portfolio) · [Galeria completa](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) · [Analytics Engineering](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Catálogo de projetos](docs/REPOSITORY_CATALOG_2026-11-21.md) · [LinkedIn](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
