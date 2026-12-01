@@ -42,6 +42,15 @@ Três cases complementares, da engenharia e qualidade dos dados até a tomada de
 [**Galeria completa**](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced) · [PBIP editável](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet) · [Case técnico](case-studies/fleet-analytics.md)
 
 <details>
+<summary><strong>Arquitetura e linhagem — Power Query, modelo dimensional e DAX</strong></summary>
+
+[![Arquitetura Fleet Analytics: Power Query, modelo estrela, DAX e Power BI](assets/architecture-fleet.svg)](assets/architecture-fleet.svg)
+
+[Modelo dimensional e regras de negócio](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced) · [Modelo semântico](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet/FleetAnalytics.SemanticModel)
+
+</details>
+
+<details>
 <summary><strong>Ver os outros três dashboards nativos</strong></summary>
 
 <table>
@@ -69,6 +78,15 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 
 *Indicadores da base simulada documentada no case. O redesign visual está em evolução; ainda não há galeria desktop final publicada.*
 
+<details>
+<summary><strong>Arquitetura e linhagem — seeds, dbt, marts e Power BI</strong></summary>
+
+[![Linhagem E-commerce: seeds CSV, dbt DuckDB, marts, Power Query e Power BI](assets/architecture-ecommerce.svg)](assets/architecture-ecommerce.svg)
+
+[Documentação de linhagem dbt](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/model-lineage.md) · [Baseline Snowflake](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/SNOWFLAKE_INTEGRATION_BASELINE_2026-10-12.md)
+
+</details>
+
 ### 03 · EquipAnalytics — Data Engineering
 
 **Problema:** garantir a confiabilidade dos indicadores operacionais diante de duplicidades, rejeições e valores inconsistentes.  
@@ -83,6 +101,15 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 [**Case técnico**](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Registro da execução](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json) · [CI registrada](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
 
 *Contagens de execução Spark local em CI (14/09/2026). A prévia acima mostra uma amostra controlada de 10 registros, não uma captura de execução Spark ou Power BI.*
+
+<details>
+<summary><strong>Arquitetura e fluxo — Bronze, qualidade, Silver e Gold</strong></summary>
+
+[![Pipeline EquipAnalytics: Bronze, validação PySpark, Silver, Gold e quarentena](assets/architecture-equip.svg)](assets/architecture-equip.svg)
+
+[Validação e reconciliação](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/docs/validacao.md) · [Registro CI de 100 mil eventos](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json)
+
+</details>
 
 ### Outros estudos analíticos
 
