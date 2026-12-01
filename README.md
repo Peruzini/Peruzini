@@ -121,7 +121,7 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 | Projeto | Competências demonstradas | Explore |
 | --- | --- | --- |
 | **Indicadores de projetos** | Backlog, prazos, planejamento e desempenho de equipes | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/indicadores-projetos) |
-| **Análise comercial** | Receita, margem, categorias e lojas | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/analise-comercial) |
+| **Análise comercial** | Receita, margem, categorias e lojas | [3 dashboards HTML](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/comercial) · [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/analise-comercial) |
 | **Marketing Analytics** | Aquisição, conversão, CAC e ROAS | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/marketing-analytics) |
 
 </details>
