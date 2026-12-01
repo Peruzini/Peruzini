@@ -4,7 +4,7 @@
 
 **Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
-[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
+[**Acessar portfólio interativo ↗**](https://peruzini.github.io/bi-analytics-portfolio/) &nbsp;·&nbsp; [Código](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
 
@@ -24,24 +24,24 @@ Seis cases complementares, da engenharia de dados à tomada de decisão.
 | :---: | :---: | :---: | :---: |
 | **6** | **20** | **4** | **16** |
 
-**[Explorar a galeria completa dos 20 dashboards →](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)**
+**[Abrir o site — explore os 6 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/fleet.png" alt="Prévia recortada de Fleet Analytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced">Fleet Analytics</a></strong><br>4 dashboards · Power BI Desktop<br>Produção, manutenção, custos e criticidade</td>
-<td width="50%" valign="top"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/ecommerce.png" alt="Prévia recortada de E-commerce Analytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics">E-commerce Analytics</a></strong><br>4 dashboards · HTML<br>Receita, pedidos, clientes e canais</td>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/fleet/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/fleet.png" alt="Prévia recortada de Fleet Analytics" width="100%"></a><br><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/fleet/">Fleet Analytics</a></strong><br>4 dashboards · Power BI Desktop<br>Produção, manutenção, custos e criticidade</td>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/analytics-engineering-snowflake-dbt/labs/ecommerce-analytics/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/ecommerce.png" alt="Prévia recortada de E-commerce Analytics" width="100%"></a><br><strong><a href="https://peruzini.github.io/analytics-engineering-snowflake-dbt/labs/ecommerce-analytics/">E-commerce Analytics</a></strong><br>4 dashboards · HTML<br>Receita, pedidos, clientes e canais</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/equip.png" alt="Prévia recortada de EquipAnalytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics">EquipAnalytics</a></strong><br>3 dashboards · HTML<br>PySpark, qualidade e consumo operacional</td>
-<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/comercial"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/comercial.png" alt="Prévia recortada de Análise Comercial" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/comercial">Análise Comercial</a></strong><br>3 dashboards · HTML<br>Receita, margem, lojas e categorias</td>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/equipanalytics/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/equip.png" alt="Prévia recortada de EquipAnalytics" width="100%"></a><br><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/equipanalytics/">EquipAnalytics</a></strong><br>3 dashboards · HTML<br>PySpark, qualidade e consumo operacional</td>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/comercial/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/comercial.png" alt="Prévia recortada de Análise Comercial" width="100%"></a><br><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/comercial/">Análise Comercial</a></strong><br>3 dashboards · HTML<br>Receita, margem, lojas e categorias</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/projetos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/projetos.png" alt="Prévia recortada de Indicadores de Projetos" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/projetos">Indicadores de Projetos</a></strong><br>3 dashboards · HTML<br>Carteira, backlog, atrasos e entregas</td>
-<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/marketing"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/marketing.png" alt="Prévia recortada de Marketing Analytics" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/marketing">Marketing Analytics</a></strong><br>3 dashboards · HTML<br>Aquisição, conversão, CAC e ROAS</td>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/projetos/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/projetos.png" alt="Prévia recortada de Indicadores de Projetos" width="100%"></a><br><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/projetos/">Indicadores de Projetos</a></strong><br>3 dashboards · HTML<br>Carteira, backlog, atrasos e entregas</td>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/marketing/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/marketing.png" alt="Prévia recortada de Marketing Analytics" width="100%"></a><br><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/labs/marketing/">Marketing Analytics</a></strong><br>3 dashboards · HTML<br>Aquisição, conversão, CAC e ROAS</td>
 </tr>
 </table>
 
-*Prévias recortadas de capturas reais; as imagens completas estão na [galeria unificada](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md). Dados sintéticos. As aplicações HTML têm código interativo para execução local, sem hospedagem pública nesta entrega.*
+*Prévias recortadas de capturas reais; as imagens completas estão na [galeria unificada](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md). Dados sintéticos. Os 16 dashboards HTML estão disponíveis online com filtros; as quatro páginas Fleet são capturas nativas do Power BI em uma galeria navegável.*
 
 <details>
 <summary><strong>Fleet Analytics — modelo dimensional, DAX e Power BI</strong></summary>
@@ -198,6 +198,6 @@ Versiono código, medidas, regras e evidências para manter a rastreabilidade. D
 
 **Dados confiáveis. Indicadores claros. Decisões melhores.**
 
-[Portfólio de BI e Analytics](https://github.com/Peruzini/bi-analytics-portfolio) · [Galeria completa](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) · [Analytics Engineering](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Catálogo de projetos](docs/REPOSITORY_CATALOG_2026-11-21.md) · [LinkedIn](https://www.linkedin.com/in/peruzini-rafael/)
+[Portfólio interativo](https://peruzini.github.io/bi-analytics-portfolio/) · [Repositório BI](https://github.com/Peruzini/bi-analytics-portfolio) · [Galeria completa](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) · [Analytics Engineering](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Catálogo de projetos](docs/REPOSITORY_CATALOG_2026-11-21.md) · [LinkedIn](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
