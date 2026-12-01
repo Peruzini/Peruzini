@@ -1,6 +1,6 @@
 <div align="center">
 
-![Rafael Peruzini — Business Intelligence, Analytics Engineering, Data e Automation](assets/profile-banner.svg)
+<img src="assets/profile-banner.svg" alt="Rafael Peruzini — Business Intelligence, Analytics Engineering, Data &amp; Automation" width="100%">
 
 **Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
@@ -12,25 +12,23 @@
 
 ## Engenharia, dados e negócio
 
-Sou formado em **Engenharia de Minas** e **Ciência de Dados**, com experiência profissional na **FGV IBRE** e na **CSN**. Combino conhecimento operacional, modelagem, automação e visualização para transformar necessidades de negócio em soluções analíticas utilizáveis.
+Formado em **Engenharia de Minas e Ciência de Dados**, com experiência em **BI e automação na FGV IBRE** e em **planejamento e indicadores operacionais na CSN**. Conecto requisitos de negócio, qualidade dos dados, modelagem e visualização.
 
-| Entender o negócio | Construir a solução | Comunicar resultados |
-| :--- | :--- | :--- |
-| Indicadores, planejamento e regras operacionais | SQL, Python, dbt, Snowflake e modelos dimensionais | Power BI, DAX, dashboards e documentação |
-
----
+**Áreas de atuação:** Business Intelligence · Analytics Engineering · Data Engineering · Automação.
 
 ## Projetos em destaque
 
-Três cases complementares, da engenharia e qualidade dos dados até a tomada de decisão. Cada projeto possui documentação, código versionado e evidências compatíveis com seu estágio de desenvolvimento.
+Três cases complementares, da engenharia de dados à tomada de decisão. Explore a solução, o código e as evidências de cada projeto.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="assets/case-fleet.svg" alt="Fleet Analytics: 4 dashboards, 68 medidas analíticas e 60 medidas de UX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced">Explorar case →</a></strong></td>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt"><img src="assets/case-ecommerce.svg" alt="E-commerce Analytics: 6 fontes sintéticas, 7 marts dbt e 39 medidas DAX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt">Explorar case →</a></strong></td>
-<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="assets/case-equip.svg" alt="EquipAnalytics: 100 mil eventos únicos, 7 testes aprovados e 99.698 registros válidos Silver" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos">Explorar case →</a></strong></td>
+<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="assets/case-fleet.svg" alt="Fleet Analytics: 4 dashboards, 68 medidas analíticas e 60 medidas de UX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced">Fleet Analytics →</a></strong></td>
+<td width="33%" align="center"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt"><img src="assets/case-ecommerce.svg" alt="E-commerce Analytics: 6 fontes sintéticas, 7 marts dbt e 39 medidas DAX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt">E-commerce Analytics →</a></strong></td>
+<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="assets/case-equip.svg" alt="EquipAnalytics: 100 mil eventos únicos, 7 testes aprovados e 99.698 registros válidos Silver" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos">EquipAnalytics →</a></strong></td>
 </tr>
 </table>
+
+**Ir direto:** [Fleet](#01--fleet-analytics--business-intelligence-operacional) · [E-commerce](#02--e-commerce-analytics--analytics-engineering) · [EquipAnalytics](#03--equipanalytics--data-engineering)
 
 ### 01 · Fleet Analytics — Business Intelligence operacional
 
@@ -111,13 +109,16 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 
 </details>
 
-### Outros estudos analíticos
+<details>
+<summary><strong>Outros estudos analíticos — projetos, comercial e marketing</strong></summary>
 
 | Projeto | Competências demonstradas | Explore |
 | --- | --- | --- |
 | **Indicadores de projetos** | Backlog, prazos, planejamento e desempenho de equipes | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/indicadores-projetos) |
 | **Análise comercial** | Receita, margem, categorias e lojas | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/analise-comercial) |
 | **Marketing Analytics** | Aquisição, conversão, CAC e ROAS | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/marketing-analytics) |
+
+</details>
 
 ---
 
@@ -131,7 +132,9 @@ Planejamento, KPIs operacionais, análise de equipamentos, acompanhamento de des
 
 ## Stack
 
-![Mapa de competências: BI, Analytics Engineering, Data Engineering e Automação](assets/competencias.svg)
+<img src="assets/competencias.svg" alt="Mapa de competências: BI, Analytics Engineering, Data Engineering e Automação" width="100%">
+
+**BI:** Power BI, DAX e Power Query · **Analytics Engineering:** SQL, dbt e Snowflake · **Data Engineering:** Python e PySpark · **Automação:** APIs e Power Automate.
 
 <details>
 <summary><strong>Ver stack técnica completa</strong></summary>
@@ -216,9 +219,9 @@ Além dos estudos de portfólio, desenvolvo projetos de pesquisa, ferramentas e 
 
 ## Como trabalho
 
-| 01 · Negócio | 02 · Dados | 03 · Modelagem | 04 · Analytics | 05 · Entrega |
-| :---: | :---: | :---: | :---: | :---: |
-| Problema e requisitos | Qualidade e regras | Modelo e transformação | Medidas e visualização | Evidência e documentação |
+**Negócio → Dados → Modelagem → Analytics → Entrega**
+
+Requisitos e regras de negócio, qualidade de dados, transformação, medidas, visualização e documentação.
 
 Versiono código, medidas, regras e evidências para manter a rastreabilidade. Distingo implementação, testes automatizados, protótipos e aceites visuais; os resultados demonstrativos não representam operações reais.
 
