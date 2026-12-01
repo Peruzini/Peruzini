@@ -1,30 +1,32 @@
 <div align="center">
 
-# Rafael Peruzini
+![Rafael Peruzini — Business Intelligence, Analytics Engineering, Data e Automation](assets/profile-banner.svg)
 
-### Business Intelligence · Analytics Engineering · Data & Automation
+**Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
-**Engenharia de Minas | Ciência de Dados**
-
-Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas que apoiam decisões.
-
-`Power BI` · `DAX` · `SQL` · `Snowflake` · `dbt` · `Python` · `PySpark`
-
-[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) · [**Projetos em destaque**](#projetos-em-destaque) · [**Experiência**](#experiência) · [**Stack**](#stack)
+[**Portfólio BI & Analytics**](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**Projetos**](#projetos-em-destaque) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack)
 
 </div>
 
 ---
 
-## Sobre mim
+## Engenharia, dados e negócio
 
-Minha trajetória combina engenharia, planejamento e tecnologia. Tenho experiência na **FGV IBRE**, com BI, dados e automação, e na **CSN**, com planejamento e indicadores operacionais. Meu foco é conectar regras de negócio, modelagem de dados e visualização para resolver problemas concretos.
+Sou formado em **Engenharia de Minas** e **Ciência de Dados**, com experiência profissional na **FGV IBRE** e na **CSN**. Combino conhecimento operacional, modelagem, automação e visualização para transformar necessidades de negócio em soluções analíticas utilizáveis.
+
+| Entender o negócio | Construir a solução | Comunicar resultados |
+| :--- | :--- | :--- |
+| Indicadores, planejamento e regras operacionais | SQL, Python, dbt, Snowflake e modelos dimensionais | Power BI, DAX, dashboards e documentação |
+
+---
 
 ## Projetos em destaque
 
-### Fleet Analytics — Business Intelligence operacional
+### 01 · Fleet Analytics — Business Intelligence operacional
 
-**4 dashboards nativos · 68 medidas analíticas · 60 medidas de UX · Power BI + DAX**
+| Dashboards Power BI | Medidas analíticas | Medidas de UX |
+| :---: | :---: | :---: |
+| **4** | **68** | **60** |
 
 <a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/01-executiva.png" alt="Fleet Analytics — dashboard executivo de produção, aderência à meta, disponibilidade e custos" width="100%"></a>
 
@@ -42,24 +44,33 @@ Modelo dimensional de equipamentos, operações, manutenção, abastecimento e m
 
 *Capturas reais do Power BI Desktop, com dados 100% sintéticos. As quatro páginas desktop foram visualmente aprovadas pelo autor.*
 
-### Mais projetos de dados
+### 02 · Analytics Engineering — E-commerce
+
+**Snowflake · dbt · SQL · Power BI**
+
+6 fontes sintéticas, 7 marts analíticos, 39 medidas DAX e um relatório de quatro páginas. Pipeline com staging, transformações, testes, snapshots e processamento incremental. O acabamento visual está em evolução.
+
+[**Explorar o repositório**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Estudo de caso](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md)
+
+### 03 · EquipAnalytics — Data Engineering
+
+**PySpark · Spark SQL · Parquet · Qualidade de dados**
+
+<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/big-data-equipamentos/assets/preview.svg" alt="Prévia estática de reconciliação e qualidade de dados no EquipAnalytics" width="680"></a>
+
+Arquitetura Bronze/Silver/Gold com tratamento de duplicidades, rejeições, reconciliação e consultas analíticas. A imagem representa uma amostra sintética controlada, não uma captura de execução Spark.
+
+[**Explorar o case**](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Evidência CI](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
+
+### Outros estudos analíticos
 
 | Projeto | Competências demonstradas | Explore |
 | --- | --- | --- |
-| **E-commerce Analytics** | Snowflake, dbt, SQL, 7 marts analíticos, 39 medidas DAX e 4 páginas de BI; redesign visual em evolução | [Repositório](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Case](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md) |
-| **EquipAnalytics** | PySpark, arquitetura Bronze/Silver/Gold, qualidade de dados, reconciliação e Parquet | [Case](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) |
 | **Indicadores de projetos** | Backlog, prazos, planejamento e desempenho de equipes | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/indicadores-projetos) |
 | **Análise comercial** | Receita, margem, categorias e lojas | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/analise-comercial) |
 | **Marketing Analytics** | Aquisição, conversão, CAC e ROAS | [Estudo](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/marketing-analytics) |
 
-<details>
-<summary><strong>EquipAnalytics — prévia e evidência técnica</strong></summary>
-
-<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/big-data-equipamentos/assets/preview.svg" alt="Prévia de indicadores e reconciliação de registros sintéticos" width="680"></a>
-
-Prévia estática de 10 registros sintéticos; não é captura de Power BI nem visual de execução Spark. [Dados e validação](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/docs/validacao.md) · [CI registrada](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046).
-
-</details>
+---
 
 ## Experiência
 
@@ -71,6 +82,11 @@ Planejamento, KPIs operacionais, análise de equipamentos, acompanhamento de des
 
 ## Stack
 
+![Mapa de competências: BI, Analytics Engineering, Data Engineering e Automação](assets/competencias.svg)
+
+<details>
+<summary><strong>Ver stack técnica completa</strong></summary>
+
 | Área | Tecnologias e práticas |
 | --- | --- |
 | **Business Intelligence** | Power BI, DAX, Power Query/M, modelagem dimensional, dashboards, KPIs |
@@ -81,6 +97,10 @@ Planejamento, KPIs operacionais, análise de equipamentos, acompanhamento de des
 | **Engenharia de software** | Git, GitHub, branches, pull requests, GitHub Actions, testes e documentação |
 | **Web / produto** | PHP, HTML, CSS, JavaScript, WordPress, Node.js |
 | **Negócio** | Levantamento de requisitos, planejamento, indicadores, análise de desvios e melhoria de processos |
+
+</details>
+
+---
 
 ## Outros projetos e produtos digitais
 
@@ -147,7 +167,9 @@ Além dos estudos de portfólio, desenvolvo projetos de pesquisa, ferramentas e 
 
 ## Como trabalho
 
-**Entender o negócio → validar os dados → modelar → calcular → visualizar → documentar.**
+| 01 · Negócio | 02 · Dados | 03 · Modelagem | 04 · Analytics | 05 · Entrega |
+| :---: | :---: | :---: | :---: | :---: |
+| Problema e requisitos | Qualidade e regras | Modelo e transformação | Medidas e visualização | Evidência e documentação |
 
 Versiono código, medidas, regras e evidências para manter a rastreabilidade. Distingo implementação, testes automatizados, protótipos e aceites visuais; os resultados demonstrativos não representam operações reais.
 
