@@ -94,7 +94,9 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 **Problema:** garantir a confiabilidade dos indicadores operacionais diante de duplicidades, rejeições e valores inconsistentes.  
 **Solução:** processamento PySpark em Bronze/Silver/Gold, validação, deduplicação, reconciliação e persistência Parquet.
 
-<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/big-data-equipamentos/assets/preview.svg" alt="Prévia estática de reconciliação de uma amostra sintética controlada" width="680"></a>
+<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/labs/equipanalytics/gallery/pipeline.png" alt="Captura real da vitrine HTML EquipAnalytics — Pipeline e escala" width="100%"></a>
+
+[**Galeria HTML — 3 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/labs/equipanalytics) · [Pipeline e escala](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/gallery/pipeline.png) · [Qualidade](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/gallery/qualidade.png) · [Eficiência operacional](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/gallery/operacao.png)
 
 | Eventos únicos gerados | Rejeições | Versões duplicadas |
 | :---: | :---: | :---: |
@@ -102,7 +104,7 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 
 [**Case técnico**](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Registro da execução](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json) · [CI registrada](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
 
-*Contagens de execução Spark local em CI (14/09/2026). A prévia acima mostra uma amostra controlada de 10 registros, não uma captura de execução Spark ou Power BI.*
+*Capturas reais do navegador. Pipeline e qualidade usam as contagens históricas de execução Spark local em CI (14/09/2026); eficiência operacional usa exclusivamente os agregados versionados da amostra de 10 registros (4 válidos). Não são capturas Power BI nem nova execução Spark.*
 
 <details>
 <summary><strong>Arquitetura e fluxo — Bronze, qualidade, Silver e Gold</strong></summary>
