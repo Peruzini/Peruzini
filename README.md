@@ -74,7 +74,11 @@ As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. 
 
 [**Repositório**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Case técnico](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md) · [PBIP](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/powerbi) · [Modelos dbt](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/models)
 
-*Indicadores da base simulada documentada no case. O redesign visual está em evolução; ainda não há galeria desktop final publicada.*
+<a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics"><img src="https://raw.githubusercontent.com/Peruzini/analytics-engineering-snowflake-dbt/main/labs/ecommerce-analytics/gallery/executiva.png" alt="Captura real do dashboard HTML E-commerce Analytics — Receita e performance" width="100%"></a>
+
+[**Galeria HTML completa — 4 dashboards**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics) · [Receita](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/executiva.png) · [Pedidos](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/pedidos.png) · [Clientes](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/clientes.png) · [Canais](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/labs/ecommerce-analytics/gallery/canais.png)
+
+*Capturas reais do navegador, dados 100% sintéticos. A vitrine HTML possui filtros, gráficos interativos e exportação; é independente do PBIP.*
 
 <details>
 <summary><strong>Arquitetura e linhagem — seeds, dbt, marts e Power BI</strong></summary>
