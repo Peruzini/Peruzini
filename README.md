@@ -22,13 +22,27 @@ Sou formado em **Engenharia de Minas** e **Ciência de Dados**, com experiência
 
 ## Projetos em destaque
 
+Três cases complementares, da engenharia e qualidade dos dados até a tomada de decisão. Cada projeto possui documentação, código versionado e evidências compatíveis com seu estágio de desenvolvimento.
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="assets/case-fleet.svg" alt="Fleet Analytics: 4 dashboards, 68 medidas analíticas e 60 medidas de UX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced">Explorar case →</a></strong></td>
+<td width="33%" align="center"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt"><img src="assets/case-ecommerce.svg" alt="E-commerce Analytics: 6 fontes sintéticas, 7 marts dbt e 39 medidas DAX" width="100%"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt">Explorar case →</a></strong></td>
+<td width="33%" align="center"><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="assets/case-equip.svg" alt="EquipAnalytics: 100 mil eventos únicos, 7 testes aprovados e 99.698 registros válidos Silver" width="100%"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos">Explorar case →</a></strong></td>
+</tr>
+</table>
+
 ### 01 · Fleet Analytics — Business Intelligence operacional
 
-| Dashboards Power BI | Medidas analíticas | Medidas de UX |
-| :---: | :---: | :---: |
-| **4** | **68** | **60** |
+**Problema:** identificar os ativos que concentram perdas de desempenho, manutenção e custos.  
+**Solução:** modelo dimensional, DAX avançado e quatro dashboards integrados de gestão de equipamentos.
 
-<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/01-executiva.png" alt="Fleet Analytics — dashboard executivo de produção, aderência à meta, disponibilidade e custos" width="100%"></a>
+<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/fleet-dax-advanced/results/gallery/01-executiva.png" alt="Captura real da Visão Executiva no Power BI Desktop" width="100%"></a>
+
+[**Galeria completa**](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced) · [PBIP editável](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet) · [Case técnico](case-studies/fleet-analytics.md)
+
+<details>
+<summary><strong>Ver os outros três dashboards nativos</strong></summary>
 
 <table>
 <tr>
@@ -38,29 +52,37 @@ Sou formado em **Engenharia de Minas** e **Ciência de Dados**, com experiência
 </tr>
 </table>
 
-Modelo dimensional de equipamentos, operações, manutenção, abastecimento e metas. Análises de produtividade, custo por tonelada, MTBF, MTTR, Pareto e criticidade multicritério em uma experiência visual integrada.
+As quatro páginas desktop foram visualmente aprovadas pelo autor e publicadas. Os dados são 100% sintéticos.
 
-[**Explorar o case e a galeria completa**](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/fleet-dax-advanced) · [PBIP editável](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/powerbi/fleet) · [Resumo do case](case-studies/fleet-analytics.md)
+</details>
 
-*Capturas reais do Power BI Desktop, com dados 100% sintéticos. As quatro páginas desktop foram visualmente aprovadas pelo autor.*
+### 02 · E-commerce Analytics — Analytics Engineering
 
-### 02 · Analytics Engineering — E-commerce
+**Problema:** consolidar fontes comerciais com granularidades distintas e evitar duplicidade na receita.  
+**Solução:** dbt staging, intermediate e marts, controles de qualidade, processamento incremental, snapshot SCD2 e consumo em Power BI.
 
-**Snowflake · dbt · SQL · Power BI**
+| Pedidos sintéticos | Receita reconhecida no cenário | Marts analíticos |
+| :---: | :---: | :---: |
+| **4.200** | **R$ 2,70 milhões** | **7** |
 
-6 fontes sintéticas, 7 marts analíticos, 39 medidas DAX e um relatório de quatro páginas. Pipeline com staging, transformações, testes, snapshots e processamento incremental. O acabamento visual está em evolução.
+[**Repositório**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Case técnico](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md) · [PBIP](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/powerbi) · [Modelos dbt](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/tree/main/models)
 
-[**Explorar o repositório**](https://github.com/Peruzini/analytics-engineering-snowflake-dbt) · [Estudo de caso](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/docs/PORTFOLIO_CASE_STUDY.md)
+*Indicadores da base simulada documentada no case. O redesign visual está em evolução; ainda não há galeria desktop final publicada.*
 
 ### 03 · EquipAnalytics — Data Engineering
 
-**PySpark · Spark SQL · Parquet · Qualidade de dados**
+**Problema:** garantir a confiabilidade dos indicadores operacionais diante de duplicidades, rejeições e valores inconsistentes.  
+**Solução:** processamento PySpark em Bronze/Silver/Gold, validação, deduplicação, reconciliação e persistência Parquet.
 
-<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/big-data-equipamentos/assets/preview.svg" alt="Prévia estática de reconciliação e qualidade de dados no EquipAnalytics" width="680"></a>
+<a href="https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/projetos/big-data-equipamentos/assets/preview.svg" alt="Prévia estática de reconciliação de uma amostra sintética controlada" width="680"></a>
 
-Arquitetura Bronze/Silver/Gold com tratamento de duplicidades, rejeições, reconciliação e consultas analíticas. A imagem representa uma amostra sintética controlada, não uma captura de execução Spark.
+| Eventos únicos gerados | Rejeições | Versões duplicadas |
+| :---: | :---: | :---: |
+| **100.000** | **302** | **200** |
 
-[**Explorar o case**](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Evidência CI](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
+[**Case técnico**](case-studies/equipanalytics.md) · [Código](https://github.com/Peruzini/bi-analytics-portfolio/tree/main/projetos/big-data-equipamentos) · [Registro da execução](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/big-data-equipamentos/results/ci-100k.json) · [CI registrada](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/34867957046)
+
+*Contagens de execução Spark local em CI (14/09/2026). A prévia acima mostra uma amostra controlada de 10 registros, não uma captura de execução Spark ou Power BI.*
 
 ### Outros estudos analíticos
 
