@@ -18,13 +18,13 @@ Formado em **Engenharia de Minas e Ciência de Dados**, com experiência em **BI
 
 ## Projetos em destaque
 
-Seis cases complementares, da engenharia de dados à tomada de decisão.
+Oito cases em duas categorias: seis de Data & Analytics e dois de Software Engineering & Automation.
 
 | Cases de BI e dados | Dashboards | Power BI Desktop | HTML |
 | :---: | :---: | :---: | :---: |
 | **6** | **20** | **4** | **16** |
 
-**[Abrir o site — explore os 6 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
+**[Abrir o site — explore os 8 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
 
 <table>
 <tr>
@@ -98,9 +98,13 @@ Projetos próprios de software e automação, com arquitetura, documentação, t
 <td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/cyberatria.png" alt="Captura real da demonstração sintética Cyber Átria" width="100%"></a></td>
 <td width="50%" valign="top"><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/">Cyber Átria — Process Automation</a></strong><br>Robô modular de automação de processos aplicado à segurança digital.<br><br>Python · SQLite · PowerShell · GitHub Actions<br>264 testes offline aprovados · 6/6 análises no piloto histórico.<br><br><a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/#arquitetura">Arquitetura</a> · <a href="https://peruzini.github.io/bi-analytics-portfolio/cyberatria/#demonstracao">Simulação interativa</a> · <a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/cyberatria/CASE.md">Case técnico</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/radar/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/radar.png" alt="Captura real da simulação sintética de contingência Radar B3" width="100%"></a></td>
+<td width="50%" valign="top"><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/radar/">Radar B3 — Financial Data Engineering</a></strong><br>Pipeline de dados financeiros com integração de fontes, checkpoints, reconciliação e publicação controlada.<br><br>Python · JavaScript · ETL · Data Quality<br>202 ativos no universo auditado · 53/53 testes de integração documentados.<br><br><a href="https://peruzini.github.io/bi-analytics-portfolio/radar/#arquitetura">Arquitetura</a> · <a href="https://peruzini.github.io/bi-analytics-portfolio/radar/#demonstracao">Laboratório de resiliência</a> · <a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/radar/CASE.md">Case técnico</a></td>
+</tr>
 </table>
 
-*Demonstração exclusivamente sintética, sem conexão com o robô real. Métricas históricas; código operacional privado.*
+*Demonstrações exclusivamente sintéticas, sem conexão com os sistemas reais. Métricas documentadas; código operacional privado.*
 
 ---
 
