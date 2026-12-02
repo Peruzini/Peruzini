@@ -14,17 +14,17 @@
 
 Formado em **Engenharia de Minas e Ciência de Dados**, com experiência em **BI e automação na FGV IBRE** e em **planejamento e indicadores operacionais na CSN**. Conecto requisitos de negócio, qualidade dos dados, modelagem e visualização.
 
-**Áreas de atuação:** Business Intelligence · Analytics Engineering · Data Engineering · Automação.
+**Áreas de atuação:** Business Intelligence · Analytics Engineering · Data Engineering · Automação · Desenvolvimento Full Stack · Gestão de produto.
 
 ## Projetos em destaque
 
-Oito cases em duas categorias: seis de Data & Analytics e dois de Software Engineering & Automation.
+Nove cases em duas categorias: seis de Data & Analytics e três de Software Engineering & Automation.
 
 | Cases de BI e dados | Dashboards | Power BI Desktop | HTML |
 | :---: | :---: | :---: | :---: |
 | **6** | **20** | **4** | **16** |
 
-**[Abrir o site — explore os 8 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
+**[Abrir o site — explore os 9 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
 
 <table>
 <tr>
@@ -101,6 +101,10 @@ Projetos próprios de software e automação, com arquitetura, documentação, t
 <tr>
 <td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/radar/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/radar.png" alt="Captura real da simulação sintética de contingência Radar B3" width="100%"></a></td>
 <td width="50%" valign="top"><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/radar/">Radar B3 — Financial Data Engineering</a></strong><br>Pipeline de dados financeiros com integração de fontes, checkpoints, reconciliação e publicação controlada.<br><br>Python · JavaScript · ETL · Data Quality<br>202 ativos no universo auditado · 53/53 testes de integração documentados.<br><br><a href="https://peruzini.github.io/bi-analytics-portfolio/radar/#arquitetura">Arquitetura</a> · <a href="https://peruzini.github.io/bi-analytics-portfolio/radar/#demonstracao">Laboratório de resiliência</a> · <a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/radar/CASE.md">Case técnico</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/competir/"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/assets/showcase/competir.png" alt="Captura da demonstração sintética COMPETIR" width="100%"></a></td>
+<td width="50%" valign="top"><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/competir/">COMPETIR — Full Stack & Product Engineering</a></strong><br>Protótipo de plataforma de eventos, inscrições e cobertura fotográfica com jornadas integradas.<br><br>Next.js · React · TypeScript · PostgreSQL · gestão de produto<br>70/70 verificações Playwright históricas · redução de 65,5% do p95 SQL em benchmark sintético.<br><br><a href="https://peruzini.github.io/bi-analytics-portfolio/competir/#arquitetura">Arquitetura</a> · <a href="https://peruzini.github.io/bi-analytics-portfolio/competir/#demonstracao">Jornadas interativas</a> · <a href="https://peruzini.github.io/bi-analytics-portfolio/competir/#desempenho">Benchmark</a> · <a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/competir/CASE.md">Case técnico</a></td>
 </tr>
 </table>
 
