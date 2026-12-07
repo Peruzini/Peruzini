@@ -1,72 +1,41 @@
-# GanttFlow for Power BI — Case Study
+# GanttFlow for Power BI — Executive Project Controls
 
-## Contexto
+**Produto próprio · Desenvolvimento de visual personalizado · Candidato 0.1.0.27**
 
-GanttFlow é um produto em desenvolvimento para visualização e análise de cronogramas dentro do Power BI.
+[**Vitrine pública**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/) · [**Laboratório interativo**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao) · [Resumo das evidências](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/ganttflow/README.md)
 
-A proposta nasceu de uma necessidade recorrente em planejamento e controle de projetos: visualizar tarefas, marcos, progresso e desvios sem depender de uma ferramenta separada para cada análise executiva.
+[![Demonstração HTML independente](https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/ganttflow/lab-preview.png)](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao)
 
-## Problema
+## Problema de negócio
 
-Visuais de Gantt básicos costumam mostrar apenas uma linha do tempo. Para planejamento e controle, isso é insuficiente quando o usuário precisa responder perguntas como:
+PMOs, planejamento e engenharia precisam compreender hierarquia de atividades, progresso e desvios de prazo no mesmo ambiente onde analisam os indicadores de negócio. Um Gantt básico não oferece toda essa leitura executiva.
 
-- quais tarefas estão atrasadas;
-- como o cronograma atual se compara à baseline;
-- onde existem desvios relevantes;
-- quais pacotes de trabalho concentram risco;
-- como o cronograma reage aos filtros do relatório Power BI.
+## Solução implementada
 
-## Direção do produto
+GanttFlow é um visual personalizado Power BI que reúne EAP interativa, progresso, marcos, baseline/forecast/actual, dependências, filtros e seleção nativa, zoom, foco atual, temas, legenda e tooltip premium. O contrato tabular aceita 22 papéis de dados. A camada de transformação permite adaptar fontes de cronograma ao contrato, sem afirmar integração direta com todos os sistemas.
 
-O desenho do GanttFlow prevê:
+## Arquitetura
 
-- hierarquia de tarefas e work packages;
-- datas de início e fim;
-- progresso;
-- milestones;
-- status e responsáveis;
-- baseline versus cronograma atual;
-- indicadores de variação;
-- filtros e cross-highlighting nativos do Power BI;
-- grade de tarefas e timeline configuráveis.
+Power BI DataView → conversão e qualidade → hierarquia e métricas de cronograma → renderização TypeScript/DOM/Less → interações e Formatting Model. Empacotamento PBIVIZ, testes unitários e controle de versões.
 
-## Modelagem
+## Resultado técnico em 07/12/2026
 
-O contrato de dados foi pensado para aceitar campos como:
+| Indicador | Evidência representativa |
+|---|---|
+| Candidato nativo | 0.1.0.27 |
+| Papéis de dados preservados | 22 |
+| Completude em fronteira nativa | 2.999 / 3.000 / 3.001 / 5.000 registros recebidos integralmente |
+| Temas | 6 |
+| Idiomas | PT / EN / ES |
+| Testes do carregador segmentado | 5/5 na etapa |
+| Build, lint e typecheck | PASS na etapa |
 
-- Task / Task ID;
-- Parent ID;
-- Start / End;
-- Progress;
-- Project;
-- Status;
-- Owner;
-- Category;
-- Milestone.
+O cenário de 3.000 registros apresentou alerta preventivo de completude; o cenário de 5.000 recebeu todos os registros e exibiu 4.749 atividades. Não se trata de benchmark de desempenho sustentado ou certificação universal.
 
-A intenção é manter uma camada de dados flexível para fontes como Excel, SQL, SharePoint, SAP, Jira, Primavera e Microsoft Project, desde que os dados sejam transformados para o contrato esperado pelo visual.
+## Limites e evolução
 
-## Decisões técnicas
-
-Os princípios atuais são:
-
-1. comportamento alinhado ao ecossistema Power BI;
-2. leitura executiva sem excesso de complexidade visual;
-3. foco em diagnóstico rápido de cronograma;
-4. modelo de dados flexível;
-5. arquitetura consciente dos requisitos de distribuição e certificação de visuais Power BI.
-
-## Status
-
-O projeto está em fase de definição de MVP e arquitetura. A especificação de produto, contrato de dados e roadmap já foram estruturados; a implementação do visual ainda não é apresentada como produto concluído.
+Validação nativa representativa no Desktop; desempenho sustentado, ciclo de vida, revisão de dependências, Service, acessibilidade ampliada, licenciamento e AppSource ainda pendentes. Não existe alegação de lançamento comercial ou certificação Microsoft. A demonstração pública HTML usa 27 registros sintéticos e não executa o PBIVIZ original. Código, pacote e relatório privados permanecem protegidos.
 
 ## Competências demonstradas
 
-- Power BI e modelagem analítica;
-- entendimento de planejamento e controle;
-- definição de produto orientado a problema;
-- desenho de contrato de dados;
-- documentação técnica;
-- versionamento com Git/GitHub.
-
-> O repositório de desenvolvimento é privado. Este case apresenta apenas o escopo técnico e as decisões de produto que podem ser compartilhadas publicamente.
+Power BI Visual SDK, TypeScript, modelagem de dados, planejamento e controle, design de produto, UX de visualização analítica, testes, versionamento e documentação técnica.

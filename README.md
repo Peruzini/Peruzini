@@ -4,7 +4,7 @@
 
 **Transformo dados operacionais em informação confiável, indicadores de negócio e soluções analíticas.**
 
-[**Acessar portfólio interativo ↗**](https://peruzini.github.io/bi-analytics-portfolio/) &nbsp;·&nbsp; [Código](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Dados & BI**](#projetos-em-destaque) &nbsp;·&nbsp; [**Software & Automação**](#software-engineering--automation) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
+[**Acessar portfólio interativo ↗**](https://peruzini.github.io/bi-analytics-portfolio/) &nbsp;·&nbsp; [Código](https://github.com/Peruzini/bi-analytics-portfolio) &nbsp;·&nbsp; [**GanttFlow**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/) &nbsp;·&nbsp; [**20 dashboards**](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md) &nbsp;·&nbsp; [**Dados & BI**](#projetos-em-destaque) &nbsp;·&nbsp; [**Software & Automação**](#software-engineering--automation) &nbsp;·&nbsp; [**Experiência**](#experiência) &nbsp;·&nbsp; [**Competências**](#stack) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/peruzini-rafael/)
 
 </div>
 
@@ -16,15 +16,26 @@ Formado em **Engenharia de Minas e Ciência de Dados**, com experiência em **BI
 
 **Áreas de atuação:** Business Intelligence · Analytics Engineering · Data Engineering · Automação · Desenvolvimento Full Stack · Gestão de produto.
 
+## Produto em destaque — GanttFlow for Power BI
+
+<table>
+<tr>
+<td width="54%" valign="top"><a href="https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao"><img src="https://raw.githubusercontent.com/Peruzini/bi-analytics-portfolio/main/ganttflow/lab-preview.png" alt="Laboratório HTML independente do GanttFlow" width="100%"></a></td>
+<td width="46%" valign="top"><strong><a href="https://peruzini.github.io/bi-analytics-portfolio/ganttflow/">GanttFlow — Executive Project Controls</a></strong><br>Visual personalizado para planejamento e controle de projetos no Power BI.<br><br>TypeScript · Power BI Visual SDK · Product Engineering<br><br><strong>0.1.0.27</strong> · candidato validado no Desktop<br><strong>5.000/5.000</strong> registros recebidos em cenário nativo de completude<br><strong>22</strong> papéis de dados · <strong>6</strong> temas · <strong>3</strong> idiomas<br><br><a href="https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao">Experimentar laboratório ↗</a> · <a href="case-studies/ganttflow.md">Case técnico ↗</a></td>
+</tr>
+</table>
+
+**Problema:** cronogramas executivos integrados aos dados do Power BI. **Solução:** EAP hierárquica, baseline/forecast/actual, dependências, marcos, análise de desvios, filtros, zoom e personalização. A imagem é do laboratório HTML; o pacote nativo e o código comercial permanecem privados. Validação representativa de completude não equivale a desempenho sustentado ou certificação AppSource.
+
 ## Projetos em destaque
 
-Nove cases em duas categorias: seis de Data & Analytics e três de Software Engineering & Automation.
+Dez cases: GanttFlow em destaque, seis de Data & Analytics e três outros de Software Engineering & Automation.
 
 | Cases de BI e dados | Dashboards | Power BI Desktop | HTML |
 | :---: | :---: | :---: | :---: |
 | **6** | **20** | **4** | **16** |
 
-**[Abrir o site — explore os 9 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
+**[Abrir o site — explore os 10 cases ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/docs/GALERIA-DASHBOARDS.md)
 
 <table>
 <tr>
@@ -196,7 +207,7 @@ Além dos estudos de portfólio, desenvolvo projetos de pesquisa, ferramentas e 
 
 | Projeto | Foco | Evidência pública |
 | --- | --- | --- |
-| **GanttFlow for Power BI** | Produto de Gantt para planejamento, baseline e análise de desvios no Power BI | [Case study](case-studies/ganttflow.md) |
+| **GanttFlow for Power BI** | Candidato funcional 0.1.0.27, validação nativa representativa; comercialização em preparação | [Vitrine pública](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/) · [Case study](case-studies/ganttflow.md) |
 | **VTT Scene Compiler** | Pipeline assistido por IA para reconstrução estrutural de battlemaps | [Case study com arquitetura e benchmarks](case-studies/vtt-scene-compiler.md) |
 | **CYBER ÁTRIA** | Scanner passivo e autorizado com saída estruturada para revisão | [Case study com pipeline e validação prática](case-studies/cyber-atria.md) |
 | **API de gerenciamento do Facebook** | Integração entre Página do Facebook, Meta Graph API e clientes autorizados | [Repositório público](https://github.com/Peruzini/API-de-gerenciamento-do-Facebook) |
