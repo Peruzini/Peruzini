@@ -1,6 +1,6 @@
 # GanttFlow for Power BI — Executive Project Controls
 
-**Produto próprio · Desenvolvimento de visual personalizado · Candidato 0.1.0.27**
+**Projeto autoral · Business Intelligence & Product Engineering · Validação nativa documentada em 07/12/2026 (0.1.0.27)**
 
 [**Vitrine pública**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/) · [**Laboratório interativo**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao) · [Resumo das evidências](https://github.com/Peruzini/bi-analytics-portfolio/blob/main/ganttflow/README.md)
 
@@ -38,4 +38,13 @@ Validação nativa representativa no Desktop; desempenho sustentado, ciclo de vi
 
 ## Competências demonstradas
 
-Power BI Visual SDK, TypeScript, modelagem de dados, planejamento e controle, design de produto, UX de visualização analítica, testes, versionamento e documentação técnica.
+| Área | Aplicação no projeto |
+| --- | --- |
+| Business Intelligence e planejamento | Contrato de dados de cronograma, EAP, avanço, baseline, forecast e análise de desvios. |
+| Engenharia de software | Componentes TypeScript, Power BI Visual SDK, conversão do DataView, renderização DOM/Less e Formatting Model. |
+| Engenharia de produto | Requisitos de negócio, UX analítica, hierarquia, temas, personalização e internacionalização. |
+| Qualidade e entrega | Testes unitários, typecheck, lint, build, versionamento Git e empacotamento PBIVIZ. |
+
+A vitrine e o laboratório público complementam as evidências nativas com uma apresentação independente e navegável. As competências acima descrevem o escopo documentado do projeto, não resultados de clientes ou uma certificação de produção.
+
+[Voltar ao perfil profissional](../README.md) · [Explorar os demais cases](https://peruzini.github.io/bi-analytics-portfolio/#cases)
